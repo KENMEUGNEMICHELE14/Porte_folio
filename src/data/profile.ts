@@ -10,7 +10,7 @@ export const profile: Profile = {
   lastName: "KENMEUGNE TCHOUNGA",
   title: "Élève-ingénieur en BIG DATA ET HPC",
   heroIntro:
-    "Elève Ingénieur à l'ENSEEIHT de TOULOUSE dans le département de Science Numérique parcours BIG DATA & HPC avec une grande passion de de devenir data science dans le domaine de la santé.",
+    "Elève Ingénieur à l'ENSEEIHT de TOULOUSE dans le département de Science Numérique parcours BIG DATA & HPC avec une grande passion de devenir data science dans le domaine de la santé.",
   location: "Toulouse, FRANCE", // TODO : à confirmer (ou Toulouse, France)
   email: "michelekenmeugne@gmail.com", // TODO
   phone: "0753593970", // TODO

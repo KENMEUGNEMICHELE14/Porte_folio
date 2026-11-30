@@ -23,7 +23,7 @@ export default function About() {
         </div>
       </div>
 
-      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {about.highlights.map((h) => (
           <div key={h.title} className="card p-5">
             <h4 className="font-display font-semibold text-white">{h.title}</h4>

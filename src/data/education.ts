@@ -2,16 +2,16 @@ import type { EducationItem } from "@/types";
 
 /** ➜ SECTION « FORMATION » (du plus récent au plus ancien) */
 export const education: EducationItem[] = [
-  {
+{
     id: "enseeiht",
     degree: "Double diplôme – Ingénieur en Sciences du Numérique, spécialité Big Data & HPC",
-    school: "ENSEEIHT",
+    school: "ENSEEIHT (Toulouse INP)",
     period: "2026 - 2027",
     location: "Toulouse, France",
     status: "En cours",
     description:
-      "Double diplôme d'ingénieur avec une spécialisation en Big Data et calcul haute performance (HPC).",
-    tags: ["Big Data", "HPC", "Sciences du Numérique"],
+      "Arrivée en mobilité dans le cadre du partenariat avec l'ENSPY (Cameroun), j'ai choisi l'ENSEEIHT pour sa spécialisation en Big Data & HPC et l'opportunité d'enrichir mon parcours. Ce cadre d'études me permet d'approfondir mon domaine grâce à des ressources pédagogiques complètes et des enseignants disponibles, tout en appréciant la découverte du multiculturalise qui m'entoure ici.",
+    tags: ["Big Data", "HPC", "Double diplôme", "Mobilité"],
   },
   {
   id: "enspy-gi",

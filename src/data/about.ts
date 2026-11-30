@@ -11,23 +11,19 @@ export const about: AboutData = {
 "Aujourd'hui, Mon objectif est d'orienter mes compétences en Data Science et IA vers la médecine de précision. Je souhaite concevoir des modèles prédictifs capables d'assister les praticiens dans le diagnostic, d'analyser l'évolution des pathologies à partir de biomarqueurs complexes et de contribuer au développement de thérapies personnalisées adaptées à chaque patient.",
     // TODO : ajoute ici 1 ou 2 phrases perso (valeurs, objectifs, loisirs…)
   ],
-  image: "", // TODO : "/images/profile/about.jpg"
+  image: "/images/profile/metier.jpeg",
   highlights: [
     {
       title: "Data science & santé",
       text: "Modèles de prédiction pour aider au diagnostic.",
     },
     {
-      title: "Électronique & IoT",
-      text: "Dispositifs connectés : GPS, GSM, LoRa.",
+      title: "Bénévolat & mentorat",
+      text: "Engagement associatif, Accompagnement des élèves dans les diciplines scientifiques.",
     },
     {
-      title: "Données en entreprise",
-      text: "Flux de données, tableaux de bord et notifications automatiques.",
-    },
-    {
-      title: "Engagement",
-      text: "Clubs, bénévolat et entraide entre étudiants.",
+      title: "Loisirs & vie sociale",
+      text: "Écoute musicale,Discussion avec l'entourage.",
     },
   ],
 };
