@@ -12,18 +12,21 @@ export const about: AboutData = {
     // TODO : ajoute ici 1 ou 2 phrases perso (valeurs, objectifs, loisirs…)
   ],
   image: "/images/profile/metier.jpeg",
-  highlights: [
-    {
-      title: "Data science & santé",
-      text: "Modèles de prédiction pour aider au diagnostic.",
-    },
-    {
-      title: "Bénévolat & mentorat",
-      text: "Engagement associatif, Accompagnement des élèves dans les diciplines scientifiques.",
-    },
-    {
-      title: "Loisirs & vie sociale",
-      text: "Écoute musicale,Discussion avec l'entourage.",
-    },
-  ],
+highlights: [
+  {
+    tag: "01 • Objectif principal",
+    title: "Data Scientist en santé",
+    text: "Concevoir des modèles d'IA et d'imagerie médicale pour aider au diagnostic.",
+  },
+  {
+    tag: "02 • Expertise Big Data",
+    title: "Data Engineer en santé",
+    text: "Construire des pipelines sécurisés pour structurer les données médicales.",
+  },
+  {
+    tag: "03 • Perspective académique",
+    title: "Enseignant-chercheur",
+    text: "Transmettre les savoirs et faire avancer la recherche en IA médicale.",
+  },
+],
 };

@@ -18,7 +18,7 @@ export interface AboutData {
   heading: string;
   paragraphs: string[];
   image: string;
-  highlights: { title: string; text: string }[];
+  highlights: { title: string; text: string;tag?: string; }[];
 }
 
 export interface SkillItem {

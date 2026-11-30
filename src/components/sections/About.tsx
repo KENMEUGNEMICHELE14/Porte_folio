@@ -22,15 +22,34 @@ export default function About() {
           </div>
         </div>
       </div>
-
-      <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {about.highlights.map((h) => (
-          <div key={h.title} className="card p-5">
-            <h4 className="font-display font-semibold text-white">{h.title}</h4>
-            <p className="mt-2 text-sm text-slate-400">{h.text}</p>
-          </div>
-        ))}
+    <div className="mt-12">
+      <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-cyan-400">
+        Mes perspectives de carrière
+      </p>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {about.highlights.map((h) => {
+          const [num, label] = (h.tag ?? "").split("•").map((s) => s.trim());
+          return (
+            <div key={h.title} className="card p-5">
+              <div className="flex items-center gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cyan-400/15 font-display text-lg font-extrabold text-cyan-400 ring-1 ring-cyan-400/40">
+                  {num}
+                </span>
+                {label && (
+                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-300">
+                    {label}
+                  </span>
+                )}
+              </div>
+              <h4 className="mt-3.5 font-display font-semibold text-white">
+                {h.title}
+              </h4>
+              <p className="mt-2 text-sm text-slate-400">{h.text}</p>
+            </div>
+          );
+        })}
       </div>
+</div>
     </Section>
   );
 }

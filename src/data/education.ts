@@ -10,7 +10,7 @@ export const education: EducationItem[] = [
     location: "Toulouse, France",
     status: "En cours",
     description:
-      "Arrivée en mobilité dans le cadre du partenariat avec l'ENSPY (Cameroun), j'ai choisi l'ENSEEIHT pour sa spécialisation en Big Data & HPC et l'opportunité d'enrichir mon parcours. Ce cadre d'études me permet d'approfondir mon domaine grâce à des ressources pédagogiques complètes et des enseignants disponibles, tout en appréciant la découverte du multiculturalise qui m'entoure ici.",
+      "Arrivée en mobilité dans le cadre du partenariat avec l'ENSPY (Cameroun), j'ai choisi l'ENSEEIHT pour sa spécialisation en Big Data & HPC et l'opportunité d'enrichir mon parcours. Ce cadre d'études me permet d'approfondir mon domaine grâce à des ressources pédagogiques complètes et des enseignants disponibles, tout en appréciant la découverte du multiculturalisme qui m'entoure.",
     tags: ["Big Data", "HPC", "Double diplôme", "Mobilité"],
   },
   {
