@@ -14,7 +14,6 @@ const links = [
   { href: "#certifications", key: "certifications" },
   { href: "#projects", key: "projects" },
   { href: "#experience", key: "experience" },
-  { href: "#competitions", key: "competitions" },
   { href: "#engagement", key: "engagement" },
   { href: "#contact", key: "contact" },
 ];

@@ -7,7 +7,6 @@ import Education from "@/components/sections/Education";
 import Certifications from "@/components/sections/Certifications";
 import Projects from "@/components/sections/Projects";
 import Experience from "@/components/sections/Experience";
-import Competitions from "@/components/sections/Competitions";
 import Engagement from "@/components/sections/Engagement";
 import Contact from "@/components/sections/Contact";
 
@@ -24,7 +23,6 @@ export default function Home() {
         <Certifications />
         <Projects />
         <Experience />
-        <Competitions />
         <Engagement />
         <Contact />
       </main>

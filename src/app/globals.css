@@ -32,7 +32,7 @@
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --color-ink: 244 239 226;
+  --color-ink: 242 233 214;
   --color-white: 48 45 39;
   --color-slate-50: 40 38 34;
   --color-slate-100: 48 45 39;
@@ -41,10 +41,10 @@
   --color-slate-400: 91 85 74;
   --color-slate-500: 105 99 87;
   --color-slate-600: 127 120 106;
-  --color-slate-700: 193 186 171;
-  --color-slate-800: 216 209 193;
-  --color-slate-900: 235 229 214;
-  --color-slate-950: 244 239 226;
+  --color-slate-700: 175 157 123;
+  --color-slate-800: 190 173 138;
+  --color-slate-900: 203 186 151;
+  --color-slate-950: 242 233 214;
   --color-sky-300: 3 105 161;
   --color-sky-400: 3 105 161;
   --color-sky-500: 3 105 161;

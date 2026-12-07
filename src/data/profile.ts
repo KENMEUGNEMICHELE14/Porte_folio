@@ -16,6 +16,7 @@ export const profile: Profile = {
   phone: "0753593970", // TODO
   github: "https://github.com/KENMEUGNEMICHELE14", // TODO : https://github.com/ton-pseudo
   linkedin: "https://www.linkedin.com/in/michelekenmeugne/", // TODO : https://linkedin.com/in/ton-profil
-  cvPath: "/images/experience/CV_Michele_Kenmeugne_oncologie.pdf", // TODO : dépose ton CV dans public/cv.pdf
+  cvPath: "/images/experience/cv.pdf",
+  cvPathEn: "/images/experience/cv-en.pdf",
   avatar: "/images/profile/pm.jpg", // TODO : "/images/profile/me.png"
 };

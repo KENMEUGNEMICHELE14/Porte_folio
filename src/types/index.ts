@@ -15,6 +15,7 @@ export interface Profile {
   github: string;
   linkedin: string;
   cvPath: string;
+  cvPathEn: string;
   avatar: string;
 }
 

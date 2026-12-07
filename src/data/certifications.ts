@@ -13,12 +13,4 @@ export const certifications: Certification[] = [
     image: "/images/certifications/securite/s.png",
     verifyUrl: "/images/certifications/securite/attestations-cybersecurite.pdf",
   },
-  {
-    id: "matlab",
-    title: "Certification MATLAB",
-    source: "TODO : organisme",
-    description: "TODO : décris ce que la certification atteste.",
-    image: "", // "/images/certifications/matlab.png"
-    verifyUrl: "",
-  },
 ];

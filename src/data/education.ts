@@ -6,7 +6,7 @@ export const education: EducationItem[] = [
     id: "enseeiht",
     degree: "Double diplôme – Ingénieur en Sciences du Numérique, spécialité Big Data & HPC",
     school: "ENSEEIHT (Toulouse INP)",
-    period: "2026 - 2027",
+    period: "2026 - 2028",
     location: "Toulouse, France",
     status: "En cours",
     description:
@@ -17,9 +17,9 @@ export const education: EducationItem[] = [
   id: "enspy-gi",
   degree: "Génie Informatique",
   school: "École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)",
-  period: "2024 - 2026",
+  period: "2024 - 2027",
   location: "Yaoundé, Cameroun",
-  status: "Terminé",
+  status: "En cours",
   description:
     "Formation d'ingénieur en informatique (3e et 4e années). Enseignements clés : algorithmique et programmation orientée objet (POO), architecture des systèmes et réseaux, conception et administration de bases de données, ainsi qu'analyse de données.",
   tags: ["Programmation", "Systèmes", "Réseaux", "Data"],
@@ -27,7 +27,7 @@ export const education: EducationItem[] = [
 
   {
     id: "enspy-msp",
-    degree: "Mathématiques – Sciences Physiques (MSP)",
+    degree: "Classes Préparatoires (MSP)",
     school: "École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)",
     period: "2022 - 2024",
     location: "Yaoundé, Cameroun",

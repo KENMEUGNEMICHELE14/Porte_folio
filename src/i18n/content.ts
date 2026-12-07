@@ -29,7 +29,7 @@ const english = {
   hero: {
     greeting: "Hello, I'm",
     projects: "View my projects",
-    downloadCv: "Download CV (French)",
+    downloadCv: "Download CV",
     avatarAlt: "Profile photo",
   },
   imageSlot: {
@@ -359,7 +359,7 @@ const french = {
   hero: {
     greeting: "Salut, je suis",
     projects: "Voir mes projets",
-    downloadCv: "Télécharger mon CV (français)",
+    downloadCv: "Télécharger mon CV ",
     avatarAlt: "Photo de profil",
   },
   imageSlot: {

@@ -63,6 +63,7 @@ export default function Projects() {
                 }
                 hint={`public/images/projects/${p.id}.jpg`}
                 className="aspect-video w-full rounded-none border-0 border-b border-slate-800"
+                fit={p.id === "diagnostic-tumeur" ? "contain" : "cover"}
               />
 
               <span

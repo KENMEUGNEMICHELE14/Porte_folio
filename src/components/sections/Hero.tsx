@@ -13,6 +13,7 @@ export default function Hero() {
   const copy = messages[language].hero;
   const title = language === "en" ? englishProfileText.title : profile.title;
   const intro = language === "en" ? englishProfileText.heroIntro : profile.heroIntro;
+  const cvPath = language === "en" ? profile.cvPathEn : profile.cvPath;
   return (
     <section id="home" className="relative overflow-hidden pt-32 pb-20">
       <div
@@ -32,7 +33,7 @@ export default function Hero() {
             <a href="#projects" className="btn-primary">
               {copy.projects}
             </a>
-            <a href={profile.cvPath} download className="btn-ghost">
+            <a href={cvPath} download className="btn-ghost">
               <Download className="h-4 w-4" aria-hidden />
               {copy.downloadCv}
             </a>

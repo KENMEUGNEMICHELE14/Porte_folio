@@ -7,7 +7,7 @@ import type { EngagementGroup } from "@/types";
  */
 export const engagementGroups: EngagementGroup[] = [
   {
-    title: "Engagement civique",
+    title: "Job Etudiant",
     items: [
       {
         id: "cours-complementaires",
@@ -26,7 +26,7 @@ export const engagementGroups: EngagementGroup[] = [
     ],
   },
   {
-    title: "Vie associative",
+    title: "Engagement civique",
     items: [
       {
         id: "enseeiht-benevolat",
@@ -43,7 +43,7 @@ export const engagementGroups: EngagementGroup[] = [
         role: "Membre",
         period: "2025 - 2026",
         description: "Contribution, au sein d'un trinôme, à l'analyse des besoins et aux spécifications fonctionnelles d'une application de gestion de mutuelle d'entreprise (cotisations, épargne et prêts entre collaborateurs).",
-        images: [],
+        images: ["images/engagement/club_projet.jpeg"],
       },
       {
         id: "club-gi-sg",
@@ -51,7 +51,7 @@ export const engagementGroups: EngagementGroup[] = [
         role: "Secrétaire Général adjoint", 
         period: "2024 - 2025", 
         description: "Tout au long du mandat, j'ai rédigé les comptes-rendus des réunions et écrit les lettres d'invitation destinées aux personnalités pour les différents événements organisés.",
-        images: [],
+        images: ["images/engagement/gi.jpeg"],
       },
       {
         id: "delegue",
@@ -59,7 +59,7 @@ export const engagementGroups: EngagementGroup[] = [
         role: "Délégué de classe",
         period: "2022 - 2024", // TODO : à confirmer
         description: "Représentation des étudiants de la classe au près de l'administration.",
-        images: [],
+        images: ["images/engagement/chef_classe.jpeg"],
       },
     ],
   },

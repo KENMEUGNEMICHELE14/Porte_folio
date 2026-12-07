@@ -11,9 +11,16 @@ interface ImageGalleryProps {
   alt: string;
   hint?: string;
   className?: string;
+  fit?: "cover" | "contain";
 }
 
-export default function ImageGallery({ images = [], alt, hint, className = "" }: ImageGalleryProps) {
+export default function ImageGallery({
+  images = [],
+  alt,
+  hint,
+  className = "",
+  fit = "cover",
+}: ImageGalleryProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const { language } = useLanguage();
   const copy = messages[language].imageSlot;
@@ -25,7 +32,27 @@ export default function ImageGallery({ images = [], alt, hint, className = "" }:
 
   // S'il n'y a qu'une seule image, pas besoin de boutons de défilement
   if (images.length === 1) {
-    return <ImageSlot src={images[0]} alt={alt} className={className} />;
+    if (fit === "contain") {
+      return (
+        <div className={`relative overflow-hidden ${className}`}>
+          {/* Blurred backdrop fills the standard frame while the full image stays undistorted. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={images[0]}
+            alt=""
+            aria-hidden
+            className="absolute inset-0 h-full w-full scale-110 object-cover blur-xl"
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={images[0]}
+            alt={alt}
+            className="relative z-10 h-full w-full object-contain"
+          />
+        </div>
+      );
+    }
+    return <ImageSlot src={images[0]} alt={alt} className={className} fit={fit} />;
   }
 
   const prevImage = () => {
@@ -43,6 +70,7 @@ export default function ImageGallery({ images = [], alt, hint, className = "" }:
         src={images[currentIndex]}
         alt={`${alt} - photo ${currentIndex + 1}`}
         className="h-full w-full"
+        fit={fit}
       />
 
       {/* Bouton Précédent */}

@@ -63,7 +63,7 @@ export const projects: Project[] = [
     ],
     
     
-    image :[""], // "/images/projects/diagnostic.jpg"
+    image: ["/images/projects/Breast/breast.png"],
     github: "https://github.com/KENMEUGNEMICHELE14/Breast_M",
     demo: "",
   },
@@ -72,6 +72,7 @@ export const projects: Project[] = [
     title: "Fultang",
     category: "Full-Stack",
     status: "En cours", // TODO : à confirmer
+     context : "Projet de groupe (12 Personnes)",
     description:
       "Plateforme de suivi des patients dans un hôpital : le parcours du patient est digitalisé en un seul dossier, en tenant compte de ses antécédents médicaux et de son parcours de soins.",
     details: [
@@ -85,7 +86,7 @@ export const projects: Project[] = [
       },
     ],
     tags: ["Santé", "Plateforme web", "Scalabilité","JSON", "API"],
-    image: [""], // "/images/projects/fultang.jpg"
+    image: ["images/projects/Fultang/fultang.jpeg"], // "/images/projects/fultang.jpg"
     github: "",
     demo: "",
   },
