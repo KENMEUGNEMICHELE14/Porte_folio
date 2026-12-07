@@ -6,6 +6,9 @@ import { LanguageProvider } from "@/i18n/LanguageProvider";
 export const metadata: Metadata = {
   title: `Portfolio ${profile.firstName} ${profile.lastName} – Big Data & HPC`,
   description: "Portfolio bilingue français / English de Michèle Estelle Kenmeugne Tchounga.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
