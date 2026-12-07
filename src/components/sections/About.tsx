@@ -1,22 +1,33 @@
+ "use client";
+
 import { about } from "@/data/about";
 import Section from "@/components/ui/Section";
 import ImageSlot from "@/components/ui/ImageSlot";
+import { useLanguage } from "@/i18n/LanguageProvider";
+import { englishContent, messages } from "@/i18n/content";
 
 /** ➜ Section À PROPOS — données : src/data/about.ts */
 export default function About() {
+  const { language } = useLanguage();
+  const copy = messages[language].about;
+  const content = englishContent.about;
+  const paragraphs = language === "en" ? content.paragraphs : about.paragraphs;
+  const highlights = language === "en" ? content.highlights : about.highlights;
   return (
-    <Section id="about" title="À propos" subtitle="Qui je suis, d'où je viens et ce qui me motive.">
+    <Section id="about" title={copy.title} subtitle={copy.subtitle}>
       <div className="grid items-start gap-10 md:grid-cols-[0.8fr_1.2fr]">
         <ImageSlot
           src={about.image}
-          alt="Photo à propos"
+          alt={messages[language].imageSlot.aboutAlt}
           hint="public/images/profile/about.jpg"
           className="aspect-square w-full"
         />
         <div>
-          <h3 className="font-display text-2xl font-semibold text-white">{about.heading}</h3>
+          <h3 className="font-display text-2xl font-semibold text-white">
+            {language === "en" ? copy.heading : about.heading}
+          </h3>
           <div className="mt-4 space-y-4 leading-relaxed text-slate-400">
-            {about.paragraphs.map((p, i) => (
+            {paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
           </div>
@@ -24,10 +35,10 @@ export default function About() {
       </div>
     <div className="mt-12">
       <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-cyan-400">
-        Mes perspectives de carrière
+        {copy.career}
       </p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {about.highlights.map((h) => {
+        {highlights.map((h) => {
           const [num, label] = (h.tag ?? "").split("•").map((s) => s.trim());
           return (
             <div key={h.title} className="card p-5">

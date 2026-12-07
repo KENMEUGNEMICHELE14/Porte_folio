@@ -5,6 +5,8 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { profile } from "@/data/profile";
 import Section from "@/components/ui/Section";
 import SocialLinks from "@/components/ui/SocialLinks";
+import { useLanguage } from "@/i18n/LanguageProvider";
+import { messages } from "@/i18n/content";
 
 /**
  * ➜ Section CONTACT — coordonnées : src/data/profile.ts
@@ -12,6 +14,8 @@ import SocialLinks from "@/components/ui/SocialLinks";
  * Plus tard, on pourra le brancher sur une vraie API (Resend, Formspree…).
  */
 export default function Contact() {
+  const { language } = useLanguage();
+  const copy = messages[language].contact;
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
 
   const update = (key: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
@@ -32,12 +36,12 @@ export default function Contact() {
   return (
     <Section
       id="contact"
-      title="Contactez-moi"
-      subtitle="Un projet, une opportunité ou une question ? Écris-moi."
+      title={copy.title}
+      subtitle={copy.subtitle}
     >
       <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr]">
         <div className="card p-6">
-          <h3 className="font-display text-lg font-semibold text-white">Informations de contact</h3>
+          <h3 className="font-display text-lg font-semibold text-white">{copy.information}</h3>
           <ul className="mt-5 space-y-4 text-sm">
             {profile.email && (
               <li className="flex items-center gap-3">
@@ -68,31 +72,31 @@ export default function Contact() {
         </div>
 
         <form onSubmit={submit} className="card space-y-4 p-6">
-          <h3 className="font-display text-lg font-semibold text-white">Envoie-moi un message</h3>
+          <h3 className="font-display text-lg font-semibold text-white">{copy.sendMessage}</h3>
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block text-sm">
-              <span className="mb-1.5 block text-slate-300">Nom</span>
+              <span className="mb-1.5 block text-slate-300">{copy.name}</span>
               <input className={field} value={form.name} onChange={update("name")} required />
             </label>
             <label className="block text-sm">
-              <span className="mb-1.5 block text-slate-300">E-mail</span>
+              <span className="mb-1.5 block text-slate-300">{copy.email}</span>
               <input type="email" className={field} value={form.email} onChange={update("email")} required />
             </label>
           </div>
           <label className="block text-sm">
-            <span className="mb-1.5 block text-slate-300">Sujet</span>
+            <span className="mb-1.5 block text-slate-300">{copy.subject}</span>
             <input className={field} value={form.subject} onChange={update("subject")} required />
           </label>
           <label className="block text-sm">
-            <span className="mb-1.5 block text-slate-300">Message</span>
+            <span className="mb-1.5 block text-slate-300">{copy.message}</span>
             <textarea rows={5} className={field} value={form.message} onChange={update("message")} required />
           </label>
           <button type="submit" className="btn-primary" disabled={!profile.email}>
-            Envoyer le message
+            {copy.send}
           </button>
           {!profile.email && (
             <p className="text-xs text-amber-400">
-              Renseigne ton e-mail dans src/data/profile.ts pour activer l&apos;envoi.
+              {copy.missingEmail}
             </p>
           )}
         </form>

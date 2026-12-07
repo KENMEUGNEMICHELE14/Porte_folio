@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import ImageSlot from "./ImageSlot";
+import { useLanguage } from "@/i18n/LanguageProvider";
+import { messages } from "@/i18n/content";
 
 interface ImageGalleryProps {
   images?: string[];
@@ -13,6 +15,8 @@ interface ImageGalleryProps {
 
 export default function ImageGallery({ images = [], alt, hint, className = "" }: ImageGalleryProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const { language } = useLanguage();
+  const copy = messages[language].imageSlot;
 
   // Si aucune image n'est fournie, on affiche le cadre vide habituel
   if (!images || images.length === 0) {
@@ -45,8 +49,8 @@ export default function ImageGallery({ images = [], alt, hint, className = "" }:
       <button
         type="button"
         onClick={prevImage}
-        aria-label="Image précédente"
-        className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-slate-950/70 p-1.5 text-white opacity-0 transition hover:bg-slate-900 group-hover:opacity-100"
+        aria-label={copy.previous}
+        className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-black/60 p-1.5 text-white opacity-0 transition hover:bg-black/80 group-hover:opacity-100"
       >
         <ChevronLeft className="h-5 w-5" />
       </button>
@@ -55,20 +59,20 @@ export default function ImageGallery({ images = [], alt, hint, className = "" }:
       <button
         type="button"
         onClick={nextImage}
-        aria-label="Image suivante"
-        className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-slate-950/70 p-1.5 text-white opacity-0 transition hover:bg-slate-900 group-hover:opacity-100"
+        aria-label={copy.next}
+        className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-black/60 p-1.5 text-white opacity-0 transition hover:bg-black/80 group-hover:opacity-100"
       >
         <ChevronRight className="h-5 w-5" />
       </button>
 
       {/* Petits points indicateurs en bas */}
-      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5 rounded-full bg-slate-950/60 px-2.5 py-1">
+      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5 rounded-full bg-black/60 px-2.5 py-1">
         {images.map((_, idx) => (
           <button
             key={idx}
             type="button"
             onClick={() => setCurrentIndex(idx)}
-            aria-label={`Aller à l'image ${idx + 1}`}
+            aria-label={`${copy.goTo} ${idx + 1}`}
             className={`h-2 rounded-full transition-all ${
               idx === currentIndex ? "w-4 bg-sky-400" : "w-2 bg-slate-400/70 hover:bg-white"
             }`}
